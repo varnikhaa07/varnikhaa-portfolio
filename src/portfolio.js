@@ -33,7 +33,7 @@ const greeting = {
   ),
 
   resumeLink:
-    "https://drive.google.com/file/d/1O8vuJb9UkHRhnw0X4nHR-oLdsbusdL_k/view?usp=drivesdk7",
+    "https://drive.google.com/file/d/1O8vuJb9UkHRhnw0X4nHR-oLdsbusdL_k/view",
 
   displayGreeting: true
 };
